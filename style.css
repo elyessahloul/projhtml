@@ -1,0 +1,30 @@
+h1 {
+    font-family: cursive;
+ color: darksalmon;
+ text-align: center;
+ text-transform: uppercase;
+}
+li {
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#bg-orange {
+background-color: orange;
+}
+.done {
+color: red;
+text-decoration: line-through;
+}
+h2 {
+color: midnightblue;
+text-transform: uppercase;
+text-align: center;
+}
+p {
+font-size: 12px;
+/* height: 400px;
+background-repeat: no-repeat;
+background-image: sceau.jpg*/
+background-color: pink;
+padding: 1rem;
+border-radius: 15px;
+margin: 5px;}
